@@ -55,11 +55,10 @@ TP14-MyTaskList/
 
 ### Tampilan Aplikasi
 
-![Home Screen](screenshots/home.png)
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/6e600ac7-9d2a-4c2d-b37b-af1c2426fc5e" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/c2ff4a73-3ffa-4972-b4d2-0ff9ed787980" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/809b9e53-c44c-4c23-8b44-52fa3fedf87c" />
 
-![Task List](screenshots/task-list.png)
-
-![Completed Task](screenshots/completed-task.png)
 
 ## Cara Menjalankan Aplikasi
 
